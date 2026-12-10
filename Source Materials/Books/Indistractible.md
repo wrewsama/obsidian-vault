@@ -11,5 +11,12 @@ Tags:
 - observe the sensations you feel before giving in to a craving - this is the internal trigger
 - surfing the urge: when you get the urge for distraction, simply delay it by 10 minutes and see if you still want to do it
 - deliberately find novelty and ways to have fun in your tasks
+- pay attention to your self-belief and self-talk
+
+## Make Time for Traction
+- schedule based on your values instead of concrete tasks, the values will guide the tasks
+- take 15 min each week to reflect and improve your schedule
+- focus on the inputs you control, not the outputs
+- 
 ---
 Source: https://www.goodreads.com/book/show/44595007-indistractable

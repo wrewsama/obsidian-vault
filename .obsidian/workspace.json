@@ -13,30 +13,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Source Materials/Websites/To minimize incident impact, focus first on mitigation, not resolution.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "To minimize incident impact, focus first on mitigation, not resolution"
-            }
-          },
-          {
-            "id": "a090e09498cefe7e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "Source Materials/Books/Indistractible.md",
                 "mode": "source",
                 "source": false,
@@ -55,8 +31,7 @@
               "title": "Indistractible"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -115,7 +90,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "442bbbef1771067f",
@@ -201,11 +177,13 @@
       "command-palette:Open command palette": false
     }
   },
-  "active": "a090e09498cefe7e",
+  "active": "d119ed40aee155e9",
   "lastOpenFiles": [
+    "Source Materials/Websites/To minimize incident impact, focus first on mitigation, not resolution.md",
+    "Source Materials/Books/All You Have to Do Is Ask.md",
+    "Source Materials/Books/Indistractible.md",
     "Source Materials/Books/Functional Programming for Dummies.md",
     "Source Materials/Websites/Generic Mitigations.md",
-    "Source Materials/Websites/To minimize incident impact, focus first on mitigation, not resolution.md",
     "Source Materials/Websites/Why incident resolution time isn’t something you should target.md",
     "Source Materials/Websites/What does it cost to declare an incident.md",
     "Source Materials/Videos/6 Signs You Sound Junior.md",
@@ -213,7 +191,6 @@
     "Source Materials/Podcasts/Teaching in the Age of AI.md",
     "Source Materials/Books/Writing to Learn.md",
     "Source Materials/Podcasts",
-    "Source Materials/Books/Indistractible.md",
     "Source Materials/Books/Real World Ocaml.md",
     "Source Materials/Books/OCaml Programming.md",
     "Source Materials/Books/Designing Distributed Systems.md",
@@ -229,7 +206,6 @@
     "Source Materials/Books/Building Secure and Reliable Systems.md",
     "Source Materials/Books/Site Reliability Workbook.md",
     "Source Materials/Books/The Almanack of Naval Ravikant.md",
-    "Source Materials/Books/The Effective Engineer.md",
     "Main Notes/Untitled.base",
     "Main Notes/Untitled 1.base",
     "const/var",

@@ -1,4 +1,5 @@
 {
   "accentColor": "#db5cf5",
-  "textFontFamily": "Noto Sans"
+  "textFontFamily": "Noto Sans",
+  "showRibbon": true
 }
