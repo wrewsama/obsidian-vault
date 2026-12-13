@@ -17,6 +17,9 @@ Tags:
 - schedule based on your values instead of concrete tasks, the values will guide the tasks
 - take 15 min each week to reflect and improve your schedule
 - focus on the inputs you control, not the outputs
-- 
+
+# Hack Back External Triggers
+- critical question: _Is this external trigger serving me, or am I serving it?_
+
 ---
 Source: https://www.goodreads.com/book/show/44595007-indistractable
