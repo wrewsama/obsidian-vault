@@ -20,6 +20,14 @@ Tags:
 
 # Hack Back External Triggers
 - critical question: _Is this external trigger serving me, or am I serving it?_
+- timebox interruptions and interrupt-free time, communicate those times to others
+- remove screens from meetings (limit to 1 device for slides)
+- phones
+    - remove unneeded apps
+    - replace apps with less accessible / more restrictive alternatives (e.g. using only the browser for social media)
+    - rearrange your home screen: primary tools and aspirations
+    - reclaim your attention from notifications
+- use tools to remove recommendations (e.g. youtube homepage, social media FYPs)
 
 ---
 Source: https://www.goodreads.com/book/show/44595007-indistractable
