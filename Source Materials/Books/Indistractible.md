@@ -29,5 +29,11 @@ Tags:
     - reclaim your attention from notifications
 - use tools to remove recommendations (e.g. youtube homepage, social media FYPs)
 
+## Prevent Distraction with Pacts
+> Ulysses pact: freely made decision that is designed and intended to bind oneself in the future
+- effort pact: make unwanted behaviours more difficult to do
+- price pact: monetary penalty for unwanted behaviours
+- identity pact: labelling the kind of person you want to be, not just the behaviours you want to do / avoid
+
 ---
 Source: https://www.goodreads.com/book/show/44595007-indistractable
