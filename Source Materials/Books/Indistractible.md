@@ -35,5 +35,8 @@ Tags:
 - price pact: monetary penalty for unwanted behaviours
 - identity pact: labelling the kind of person you want to be, not just the behaviours you want to do / avoid
 
+## How to Make Your Workplace Indistractable
+- company culture / environment is the root issue 
+
 ---
 Source: https://www.goodreads.com/book/show/44595007-indistractable
