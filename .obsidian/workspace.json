@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Source Materials/Books/Indistractible.md",
+                "file": "Source Materials/Videos/This is BORING, but You'll OUTWORK everyone.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Indistractible"
+              "title": "This is BORING, but You'll OUTWORK everyone"
             }
           }
         ]
@@ -179,9 +179,12 @@
   },
   "active": "d119ed40aee155e9",
   "lastOpenFiles": [
+    "Source Materials/Videos/Why Software Factories Fail.md",
+    "Source Materials/Videos/This is BORING, but You'll OUTWORK everyone.md",
+    "Source Materials/Videos/All Code Is Slop (Except Mine).md",
+    "Source Materials/Books/Indistractible.md",
     "Source Materials/Websites/To minimize incident impact, focus first on mitigation, not resolution.md",
     "Source Materials/Books/All You Have to Do Is Ask.md",
-    "Source Materials/Books/Indistractible.md",
     "Source Materials/Books/Functional Programming for Dummies.md",
     "Source Materials/Websites/Generic Mitigations.md",
     "Source Materials/Websites/Why incident resolution time isn’t something you should target.md",
@@ -203,9 +206,6 @@
     "Source Materials/Websites/How to Survive Database Failover – Debezium and PostgreSQL in Production.md",
     "Source Materials/Books/Peopleware.md",
     "Source Materials/Websites/What managing emergencies at Burning Man teaches me about incident management in tech.md",
-    "Source Materials/Books/Building Secure and Reliable Systems.md",
-    "Source Materials/Books/Site Reliability Workbook.md",
-    "Source Materials/Books/The Almanack of Naval Ravikant.md",
     "Main Notes/Untitled.base",
     "Main Notes/Untitled 1.base",
     "const/var",
