@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Source Materials/Videos/This is BORING, but You'll OUTWORK everyone.md",
+                "file": "Main Notes/Rethinking Claude Code Best Practices.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -28,7 +28,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "This is BORING, but You'll OUTWORK everyone"
+              "title": "Rethinking Claude Code Best Practices"
             }
           }
         ]
@@ -179,8 +179,10 @@
   },
   "active": "d119ed40aee155e9",
   "lastOpenFiles": [
-    "Source Materials/Videos/Why Software Factories Fail.md",
+    "Source Materials/Websites/Nobody Cares How Hard You Work.md",
+    "Main Notes/Rethinking Claude Code Best Practices.md",
     "Source Materials/Videos/This is BORING, but You'll OUTWORK everyone.md",
+    "Source Materials/Videos/Why Software Factories Fail.md",
     "Source Materials/Videos/All Code Is Slop (Except Mine).md",
     "Source Materials/Books/Indistractible.md",
     "Source Materials/Websites/To minimize incident impact, focus first on mitigation, not resolution.md",
@@ -204,8 +206,6 @@
     "Source Materials/Websites/What a room of engineers asked me about realtime resilience.md",
     "Source Materials/Websites/The titanic didn't sink for just one reason.md",
     "Source Materials/Websites/How to Survive Database Failover – Debezium and PostgreSQL in Production.md",
-    "Source Materials/Books/Peopleware.md",
-    "Source Materials/Websites/What managing emergencies at Burning Man teaches me about incident management in tech.md",
     "Main Notes/Untitled.base",
     "Main Notes/Untitled 1.base",
     "const/var",
